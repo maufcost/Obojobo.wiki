@@ -1,5 +1,5 @@
 # Here's a summary of every single modal contained on Obojobo.
-### It is intended to facilitate testing and spotting bugs for us and future generations working on Obojobo. Feel free to update this list, or ask me to update any info here.
+### It is intended to facilitate testing and spotting bugs for us and future generations working on Obojobo. Feel free to update this list or ask me to update any info here 🙂
 
 Key facts to remember:
 * If an `onClose` method is not passed to a modal, we will automatically prevent that modal from closing with the `esc key`.
