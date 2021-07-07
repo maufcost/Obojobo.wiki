@@ -6,7 +6,7 @@ Key facts to remember:
 * If you prevent `esc` on a modal by not passing an `onClose` prop to it, don't forget to add to your modal a way for users to close it (e.g. cancel and ok buttons).
 * Be aware of the `hideCloseButton` prop. Even if you would like for a modal to be closed with the `esc key`, giving it the `hideCloseButton`, will hide the X button on the modal's top right hand corder.
 
-Modals on the editor:
+Modals on the editor and viewer:
 1. **Iframe Properties Modal:** Allows X and esc.
 
 2. **Figure Properties Modal:** Allows X and esc.
@@ -27,6 +27,3 @@ Modals on the dashboard:
 1. **Clicking on the `More...` button as you select a module**: Allows X and esc.
 
 2. **Clicking on the `Share` button as you select a module**: Allows X and esc.
-
-Modals on the viewer:
-@TODO
