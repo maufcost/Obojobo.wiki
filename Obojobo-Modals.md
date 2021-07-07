@@ -17,10 +17,16 @@ Modals on the editor:
 
 5. **Assessment reset dialog:** uses `hideCloseButton`. Hides X button, but esc is still allowed
 
-Modals on the viewer:
-@TODO
+6. **Click on any node's `more-info-box` and then open its triggers modal (also applies to modal to add actions and triggers to obo's button nodes):** Allows X and esc.
+
+7. **Figure properties modal:** Allows X and esc.
+
+8. **Youtube properties modal:** Allows X and esc.
 
 Modals on the dashboard:
 1. **Clicking on the `More...` button as you select a module**: Allows X and esc.
 
 2. **Clicking on the `Share` button as you select a module**: Allows X and esc.
+
+Modals on the viewer:
+@TODO
